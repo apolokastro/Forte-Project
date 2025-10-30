@@ -23,7 +23,7 @@ test('Search and Validate Movie', async ({page}) => {
   //Validate that the movie title on the details page matches the search keyword.
   await expect(page.getByRole('heading', { name: data.test1.movieName }).first()).toBeVisible();
   
-  await page.waitForTimeout(3000);
+  await page.waitForTimeout(5000);
 });
 
 test('Navigate Top 250 Movies', async ({page}) => {
@@ -53,6 +53,6 @@ test('Navigate Top 250 Movies', async ({page}) => {
   //Verify Year of release is shown
   topMovies.verifyReleaseYearLabel(data.test2.releaseYear);
   
-  await page.waitForTimeout(3000);
+  await page.waitForTimeout(5000);
 
 });
